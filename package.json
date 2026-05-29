@@ -1,0 +1,27 @@
+{
+  "name": "spanner-multiagent-supply-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server.js",
+    "client": "vite --host 0.0.0.0",
+    "init-db": "node scripts/init-db.js",
+    "seed": "node scripts/seed-db.js",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@google-cloud/spanner": "^8.0.0",
+    "@google/genai": "^2.6.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vite": "^6.0.7"
+  }
+}

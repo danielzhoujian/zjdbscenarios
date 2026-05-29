@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+adk_supply_agents/.env
+adc-copy.json
+__pycache__/
+*.pyc
+scripts/run-dev-local.ps1
+*.log
+*.err.log
+dev.*.log
+npm-debug.log*
